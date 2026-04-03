@@ -1,0 +1,18 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class Parrain extends Model
+{
+    use HasFactory;
+
+    protected $table = 'parrain';
+
+    public function filleuls()
+    {
+        return $this->hasMany(Filleul::class, 'parrain_id', 'id');
+    }
+}

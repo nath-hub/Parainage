@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "744817528318",
+    "project_id": "parainage-8bb8f",
+    "storage_bucket": "parainage-8bb8f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:744817528318:android:a693a43122bbda61d204af",
+        "android_client_info": {
+          "package_name": "smk.example.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAw6544_u0WS5k-0ZWHeGmlBTipv9ooUYs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
